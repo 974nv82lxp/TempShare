@@ -43,3 +43,4 @@ Copy .env.example to .env and configure the application.
 
 Uploaded files are stored locally and automatically deleted
 after their expiration time.
+# TempShare
