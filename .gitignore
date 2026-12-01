@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# SQLite databases
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# User uploads and temporary files
+storage/uploads/*
+storage/temporary/*
+!storage/uploads/.gitkeep
+!storage/temporary/.gitkeep
+
+# Logs and generated files
+npm-debug.log*
+*.log
+coverage/
+dist/
+
+# Local backups
+backups/
+*.zip
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Local editor and extension metadata
+.vscode/
+.snapshots/
